@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 95%;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: #3A3845;
+}
+/* start navbar section */
+.navbar{
+    padding: 28px 0;
+}
+.navbar .row{
+    justify-content: space-between;
+}
+.list .row{
+    gap:60px;
+}
+
+.icons .row{
+    gap:24px;
+}
+
