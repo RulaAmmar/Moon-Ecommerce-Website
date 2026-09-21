@@ -34,3 +34,15 @@ a{
     gap:24px;
 }
 
+/* start collections section */
+.collection{
+    width: calc((100% - 90px) / 4);
+    text-align: center;
+}
+.collections .row{
+    gap:30px; 
+}
+.collection img{
+    width: 100%;
+}
+/* end collections section */
